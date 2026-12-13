@@ -4,6 +4,10 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    # 公開直後の版は掴まない（乗っ取られた版が見つかるまでの猶予）。
+    # セキュリティ更新には cooldown が掛からない。
+    cooldown:
+      default-days: 7
     groups:
       all-actions:
         patterns:
@@ -13,6 +17,10 @@ updates:
     directory: "/"
     schedule:
       interval: "monthly"
+    # 公開直後の版は掴まない（乗っ取られた版が見つかるまでの猶予）。
+    # セキュリティ更新には cooldown が掛からない。
+    cooldown:
+      default-days: 7
     groups:
       patch:
         update-types:
