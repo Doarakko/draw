@@ -1,0 +1,7 @@
+version: "2"
+
+linters:
+  exclusions:
+    # v1 の既定の除外（Close / Write などの戻り値を見ない errcheck）を v2 でも維持する
+    presets:
+      - std-error-handling
